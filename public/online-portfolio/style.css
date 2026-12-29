@@ -1,0 +1,81 @@
+/* Based on Read Only by HTML5 UP (html5up.net), CCA 3.0 license */
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap");
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16pt; scroll-behavior: smooth; }
+body { color: #555; font: 1rem/1.75 Lato, sans-serif; }
+h1, h2, h3, strong { color: #333; font-weight: 700; }
+ul { list-style: none; }
+a { color: inherit; text-decoration: none; }
+p a, dd a, .copyright a { border-bottom: 1px solid #e4e4e4; }
+
+/* Sidebar */
+#header { position: fixed; top: 0; right: 0; display: flex; flex-direction: column; width: 23em; height: 100%; overflow-y: auto; background: #1f4a40; text-align: center; }
+#header > header { padding: 3em; }
+#header h1 { color: #fff; font-size: 1.75em; line-height: 1; }
+#header p { margin-top: 1em; color: #d5e6e0; font-style: italic; }
+.sprout { display: block; margin-bottom: 0.25em; font-size: 4em; line-height: 1.2; }
+#nav { flex-grow: 1; }
+#nav li + li { border-top: 2px solid #3a6a5e; }
+#nav a { display: block; padding: 0.85em 0; color: #fff; }
+#nav a.active { background: #fff; color: #1f4a40; }
+#header > footer { padding: 2em; }
+.icons { display: flex; justify-content: center; gap: 1em; }
+.icons a { color: #b7eadc; }
+.icons a:hover { color: #fff; }
+.icons svg { display: block; height: 1.25em; fill: currentColor; }
+
+/* Projects */
+#wrapper { padding-right: 23em; }
+.container { width: 45em; max-width: calc(100% - 4.5em); margin: 0 auto; }
+section + section { border-top: 6px solid #f4f4f4; }
+section .container { padding: 6em 0 4em; }
+h2 { margin-bottom: 0.5625em; font-size: 2em; line-height: 1.3; }
+h3 { margin-bottom: 0.5625em; font-size: 1.75em; line-height: 1.5; }
+#main p { margin-bottom: 2.25em; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.5em; }
+.shot { display: block; width: 100%; max-width: 480px; height: auto; margin-bottom: 2em; border-radius: 4px; }
+.tall { max-width: 300px; }
+.pixel { image-rendering: pixelated; }
+.award { padding-left: 1em; border-left: 4px solid #f2849e; }
+.video { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+
+.credits { margin-bottom: 2em; }
+.credits dt { margin-bottom: 0.35em; color: #b8405f; font-size: 0.75em; font-weight: 700; line-height: 2.333; letter-spacing: 0.12em; text-transform: uppercase; }
+.credits dd { line-height: 1.5; }
+.credits dd + dt { margin-top: 1.5em; }
+.tags { display: flex; flex-wrap: wrap; gap: 0.5em; }
+.tags span { padding: 0.15em 0.75em; border-radius: 4px; background: #f0f0f2; font-size: 0.9em; }
+
+.actions { display: flex; flex-wrap: wrap; gap: 0.75em; margin-bottom: 2.25em; }
+.button { display: block; padding: 0 1.5em; border-radius: 5px; background: #666; color: #fff; font-weight: 700; line-height: 2.75; text-align: center; }
+.button:hover { background: #555; }
+.primary { background: #1f4a40; }
+.primary:hover { background: #2b6456; }
+
+#footer { padding: 4em 0; background: #fafafa; }
+.copyright { color: #666; font-size: 0.8em; }
+
+@media (max-width: 1680px) { html { font-size: 13pt; } }
+@media (max-width: 1280px) { html { font-size: 11pt; } #header { width: 20em; } #wrapper { padding-right: 20em; } section .container { padding: 4em 0 2em; } #header > header { padding: 2em; } #header > footer { padding: 1.5em; } }
+
+/* Small screens: the sidebar becomes a header at the top */
+@media (max-width: 1024px) {
+	html { font-size: 12pt; }
+	#header { position: static; display: block; width: 100%; height: auto; }
+	#header > header { padding: 1.5em 1.5em 0.75em; }
+	#header p { margin-top: 0.5em; }
+	.sprout { font-size: 2.5em; }
+	#nav ul { display: flex; flex-wrap: wrap; justify-content: center; }
+	#nav li + li { border: 0; }
+	#nav a, #nav a.active { padding: 0.6em 0.75em; background: none; color: #fff; text-decoration: underline; }
+	#header > footer { padding: 1.25em 1.5em 1.75em; }
+	#wrapper { padding: 0; }
+	.container { width: auto; }
+}
+@media (max-width: 736px) {
+	.container { max-width: calc(100% - 3.4em); }
+	section .container { padding: 2em 0; }
+	.row { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) { .actions { flex-direction: column; } }
